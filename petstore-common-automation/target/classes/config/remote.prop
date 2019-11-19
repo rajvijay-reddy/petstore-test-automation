@@ -1,0 +1,5 @@
+#==========Services==========#
+petstore.server.host=https://petstore.swagger.io/v2
+petstore.server.base=/
+
+petStoreService.testFilesPath=data/petstore/

@@ -1,0 +1,845 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 3,
+        "name": "Pet Store api url",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 307888774,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "pet-store api url",
+            "match": {
+              "location": "CucumberSteps.petStoreApiUrl()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2019-11-19T16:03:20.976Z",
+        "before": [
+          {
+            "result": {
+              "duration": 88448236,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.before(Scenario)"
+            }
+          }
+        ],
+        "line": 7,
+        "name": "Cleanup - Delete the pet before creating",
+        "description": "",
+        "id": "pet-store-api-testcases;cleanup---delete-the-pet-before-creating",
+        "after": [
+          {
+            "result": {
+              "duration": 352530,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.after()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 1057453167,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I do delete on resource \"pet/10\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "delete",
+                  "offset": 5
+                },
+                {
+                  "val": "pet/10",
+                  "offset": 25
+                }
+              ],
+              "location": "CucumberSteps.getResource(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 413554214,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "I verify the status code is 200",
+            "match": {
+              "arguments": [
+                {
+                  "val": "200",
+                  "offset": 28
+                }
+              ],
+              "location": "CucumberSteps.verifyStatusCode(int)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 508286729,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "I verify the pet is deleted by doing get on resource \"pet/10\" and verifying response body content as \"Pet not found\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "pet/10",
+                  "offset": 54
+                },
+                {
+                  "val": "Pet not found",
+                  "offset": 102
+                }
+              ],
+              "location": "CucumberSteps.verifyDeleteResponseBody(String,String)"
+            },
+            "keyword": "And "
+          }
+        ]
+      },
+      {
+        "line": 3,
+        "name": "Pet Store api url",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 2925284,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "pet-store api url",
+            "match": {
+              "location": "CucumberSteps.petStoreApiUrl()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2019-11-19T16:03:23.385Z",
+        "before": [
+          {
+            "result": {
+              "duration": 366615,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.before(Scenario)"
+            }
+          }
+        ],
+        "line": 13,
+        "name": "Create a new pet",
+        "description": "",
+        "id": "pet-store-api-testcases;create-a-new-pet",
+        "after": [
+          {
+            "result": {
+              "duration": 36255,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.after()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 349078533,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "I do post on resource \"pet\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "post",
+                  "offset": 5
+                },
+                {
+                  "val": "pet",
+                  "offset": 23
+                }
+              ],
+              "location": "CucumberSteps.getResource(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1151810,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "I verify the status code is 200",
+            "match": {
+              "arguments": [
+                {
+                  "val": "200",
+                  "offset": 28
+                }
+              ],
+              "location": "CucumberSteps.verifyStatusCode(int)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 1140351,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "I verify the reponse content-type is \"application/json\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"application/json\"",
+                  "offset": 37
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseContentTType(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1645862,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "I verify the reponse body contains \"id\" as \"10\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "id",
+                  "offset": 36
+                },
+                {
+                  "val": "10",
+                  "offset": 44
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 965498,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "I verify the reponse body contains \"name\" as \"Buddy\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "name",
+                  "offset": 36
+                },
+                {
+                  "val": "Buddy",
+                  "offset": 46
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 886837,
+              "status": "passed"
+            },
+            "line": 19,
+            "name": "I verify the reponse body contains \"categoryName\" as \"TestBreed\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "categoryName",
+                  "offset": 36
+                },
+                {
+                  "val": "TestBreed",
+                  "offset": 54
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 890773,
+              "status": "passed"
+            },
+            "line": 20,
+            "name": "I verify the reponse body contains \"photoUrls\" as \"http://photourl.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "photoUrls",
+                  "offset": 36
+                },
+                {
+                  "val": "http://photourl.com",
+                  "offset": 51
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 743874,
+              "status": "passed"
+            },
+            "line": 21,
+            "name": "I verify the reponse body contains \"tagName\" as \"TestTag\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "tagName",
+                  "offset": 36
+                },
+                {
+                  "val": "TestTag",
+                  "offset": 49
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 757105,
+              "status": "passed"
+            },
+            "line": 22,
+            "name": "I verify the reponse body contains \"status\" as \"available\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "status",
+                  "offset": 36
+                },
+                {
+                  "val": "available",
+                  "offset": 48
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          }
+        ]
+      },
+      {
+        "line": 3,
+        "name": "Pet Store api url",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 1615682,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "pet-store api url",
+            "match": {
+              "location": "CucumberSteps.petStoreApiUrl()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2019-11-19T16:03:23.753Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1748733,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.before(Scenario)"
+            }
+          }
+        ],
+        "line": 25,
+        "name": "Get the newly created pet",
+        "description": "",
+        "id": "pet-store-api-testcases;get-the-newly-created-pet",
+        "after": [
+          {
+            "result": {
+              "duration": 39552,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.after()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 391958578,
+              "status": "passed"
+            },
+            "line": 26,
+            "name": "I do get on resource \"pet/10\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "get",
+                  "offset": 5
+                },
+                {
+                  "val": "pet/10",
+                  "offset": 22
+                }
+              ],
+              "location": "CucumberSteps.getResource(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1155873,
+              "status": "passed"
+            },
+            "line": 27,
+            "name": "I verify the status code is 200",
+            "match": {
+              "arguments": [
+                {
+                  "val": "200",
+                  "offset": 28
+                }
+              ],
+              "location": "CucumberSteps.verifyStatusCode(int)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 989544,
+              "status": "passed"
+            },
+            "line": 28,
+            "name": "I verify the reponse content-type is \"application/json\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"application/json\"",
+                  "offset": 37
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseContentTType(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1606498,
+              "status": "passed"
+            },
+            "line": 29,
+            "name": "I verify the reponse body contains \"name\" as \"Buddy\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "name",
+                  "offset": 36
+                },
+                {
+                  "val": "Buddy",
+                  "offset": 46
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 911846,
+              "status": "passed"
+            },
+            "line": 30,
+            "name": "I verify the reponse body contains \"categoryName\" as \"TestBreed\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "categoryName",
+                  "offset": 36
+                },
+                {
+                  "val": "TestBreed",
+                  "offset": 54
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 806731,
+              "status": "passed"
+            },
+            "line": 31,
+            "name": "I verify the reponse body contains \"photoUrls\" as \"http://photourl.com\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "photoUrls",
+                  "offset": 36
+                },
+                {
+                  "val": "http://photourl.com",
+                  "offset": 51
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 818380,
+              "status": "passed"
+            },
+            "line": 32,
+            "name": "I verify the reponse body contains \"tagName\" as \"TestTag\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "tagName",
+                  "offset": 36
+                },
+                {
+                  "val": "TestTag",
+                  "offset": 49
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 784546,
+              "status": "passed"
+            },
+            "line": 33,
+            "name": "I verify the reponse body contains \"status\" as \"available\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "status",
+                  "offset": 36
+                },
+                {
+                  "val": "available",
+                  "offset": 48
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          }
+        ]
+      },
+      {
+        "line": 3,
+        "name": "Pet Store api url",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 2034333,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "pet-store api url",
+            "match": {
+              "location": "CucumberSteps.petStoreApiUrl()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2019-11-19T16:03:24.167Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1533992,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.before(Scenario)"
+            }
+          }
+        ],
+        "line": 36,
+        "name": "Update pet name for the newly created pet",
+        "description": "",
+        "id": "pet-store-api-testcases;update-pet-name-for-the-newly-created-pet",
+        "after": [
+          {
+            "result": {
+              "duration": 44521,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.after()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 315907287,
+              "status": "passed"
+            },
+            "line": 37,
+            "name": "I do put on resource \"pet\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "put",
+                  "offset": 5
+                },
+                {
+                  "val": "pet",
+                  "offset": 22
+                }
+              ],
+              "location": "CucumberSteps.getResource(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 945943,
+              "status": "passed"
+            },
+            "line": 38,
+            "name": "I verify the status code is 200",
+            "match": {
+              "arguments": [
+                {
+                  "val": "200",
+                  "offset": 28
+                }
+              ],
+              "location": "CucumberSteps.verifyStatusCode(int)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 1067438,
+              "status": "passed"
+            },
+            "line": 39,
+            "name": "I verify the reponse content-type is \"application/json\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"application/json\"",
+                  "offset": 37
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseContentTType(String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1600532,
+              "status": "passed"
+            },
+            "line": 40,
+            "name": "I verify the reponse body contains \"name\" as \"BuddyModified\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "name",
+                  "offset": 36
+                },
+                {
+                  "val": "BuddyModified",
+                  "offset": 46
+                }
+              ],
+              "location": "CucumberSteps.verifyResponseBody(String,String)"
+            },
+            "keyword": "And "
+          }
+        ]
+      },
+      {
+        "line": 3,
+        "name": "Pet Store api url",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 2221664,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "pet-store api url",
+            "match": {
+              "location": "CucumberSteps.petStoreApiUrl()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2019-11-19T16:03:24.499Z",
+        "before": [
+          {
+            "result": {
+              "duration": 643516,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.before(Scenario)"
+            }
+          }
+        ],
+        "line": 44,
+        "name": "Delete newly created pet",
+        "description": "",
+        "id": "pet-store-api-testcases;delete-newly-created-pet",
+        "after": [
+          {
+            "result": {
+              "duration": 66006,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberSteps.after()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 322880816,
+              "status": "passed"
+            },
+            "line": 45,
+            "name": "I do delete on resource \"pet/10\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "delete",
+                  "offset": 5
+                },
+                {
+                  "val": "pet/10",
+                  "offset": 25
+                }
+              ],
+              "location": "CucumberSteps.getResource(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1430480,
+              "status": "passed"
+            },
+            "line": 46,
+            "name": "I verify the status code is 200",
+            "match": {
+              "arguments": [
+                {
+                  "val": "200",
+                  "offset": 28
+                }
+              ],
+              "location": "CucumberSteps.verifyStatusCode(int)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 319110337,
+              "status": "passed"
+            },
+            "line": 47,
+            "name": "I verify the pet is deleted by doing get on resource \"pet/10\" and verifying response body content as \"Pet not found\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "pet/10",
+                  "offset": 54
+                },
+                {
+                  "val": "Pet not found",
+                  "offset": 102
+                }
+              ],
+              "location": "CucumberSteps.verifyDeleteResponseBody(String,String)"
+            },
+            "keyword": "And "
+          }
+        ]
+      }
+    ],
+    "name": "Pet Store API testcases",
+    "description": "",
+    "id": "pet-store-api-testcases",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/features/petstore.feature",
+    "tags": []
+  }
+]

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="5" time="4.167133">
+    <testcase classname="Pet Store API testcases" name="Cleanup - Delete the pet before creating" time="2.405833">
+        <system-out>
+            <![CDATA[Given pet-store api url.....................................................passed
+When I do delete on resource "pet/10".......................................passed
+Then I verify the status code is 200........................................passed
+And I verify the pet is deleted by doing get on resource "pet/10" and verifying response body content as "Pet not found".passed
+]]>
+        </system-out>
+    </testcase>
+    <testcase classname="Pet Store API testcases" name="Create a new pet" time="0.365655">
+        <system-out>
+            <![CDATA[Given pet-store api url.....................................................passed
+When I do post on resource "pet"............................................passed
+Then I verify the status code is 200........................................passed
+And I verify the reponse content-type is "application/json".................passed
+And I verify the reponse body contains "id" as "10".........................passed
+And I verify the reponse body contains "name" as "Buddy"....................passed
+And I verify the reponse body contains "categoryName" as "TestBreed"........passed
+And I verify the reponse body contains "photoUrls" as "http://photourl.com".passed
+And I verify the reponse body contains "tagName" as "TestTag"...............passed
+And I verify the reponse body contains "status" as "available"..............passed
+]]>
+        </system-out>
+    </testcase>
+    <testcase classname="Pet Store API testcases" name="Get the newly created pet" time="0.410932">
+        <system-out>
+            <![CDATA[Given pet-store api url.....................................................passed
+When I do get on resource "pet/10"..........................................passed
+Then I verify the status code is 200........................................passed
+And I verify the reponse content-type is "application/json".................passed
+And I verify the reponse body contains "name" as "Buddy"....................passed
+And I verify the reponse body contains "categoryName" as "TestBreed"........passed
+And I verify the reponse body contains "photoUrls" as "http://photourl.com".passed
+And I verify the reponse body contains "tagName" as "TestTag"...............passed
+And I verify the reponse body contains "status" as "available"..............passed
+]]>
+        </system-out>
+    </testcase>
+    <testcase classname="Pet Store API testcases" name="Update pet name for the newly created pet" time="0.330936">
+        <system-out>
+            <![CDATA[Given pet-store api url.....................................................passed
+When I do put on resource "pet".............................................passed
+Then I verify the status code is 200........................................passed
+And I verify the reponse content-type is "application/json".................passed
+And I verify the reponse body contains "name" as "BuddyModified"............passed
+]]>
+        </system-out>
+    </testcase>
+    <testcase classname="Pet Store API testcases" name="Delete newly created pet" time="0.653777">
+        <system-out>
+            <![CDATA[Given pet-store api url.....................................................passed
+When I do delete on resource "pet/10".......................................passed
+Then I verify the status code is 200........................................passed
+And I verify the pet is deleted by doing get on resource "pet/10" and verifying response body content as "Pet not found".passed
+]]>
+        </system-out>
+    </testcase>
+</testsuite>

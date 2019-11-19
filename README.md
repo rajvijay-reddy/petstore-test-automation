@@ -1,7 +1,9 @@
 # petstore-test-automation
 
 Installing
+
 git clone https://github.com/rajvijay-reddy/petstore-test-automation.git
+
 petstore-test-automation is a maven multi modules project. 
 
 

@@ -6,6 +6,7 @@ git clone https://github.com/rajvijay-reddy/petstore-test-automation.git
 
 petstore-test-automation is a maven multi modules project. 
 
+Make sure maven is installed. 
 
 ## Running test from command line:
 
@@ -30,6 +31,7 @@ Method 2] In terminal
           
 
  ## Running test from Intellij IDE:
+ Import the project as Maven.
 
 Make sure lombok is installed as the automation tests are using lombok. Follow link - https://projectlombok.org/setup/intellij for installing lombok in IntelliJ ide.
 

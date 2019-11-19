@@ -8,19 +8,17 @@ import java.util.Properties;
 
 @Slf4j
 public class ConfigUtils {
-	
-    public static void getEnvironmentProperties(Properties environmentProperties) {
 
-         String environment = "config/remote.prop";
+    public static void getEnvironmentProperties(Properties environmentProperties) {
+        String environment = "config/remote.prop";
         if (environment == null || environment.isEmpty()) {
-        log.info("Configuration file not specified");
+            log.info("Configuration file not specified");
             Assertions
                     .assertThat(environment)
                     .withFailMessage("Configuration file not specified")
                     .isNotNull()
                     .isNotBlank();
         }
-
         InputStream input = null;
         try {
             input = FileUtils.getInputStream(environment);

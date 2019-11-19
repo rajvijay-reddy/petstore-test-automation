@@ -6,6 +6,11 @@ import java.io.*;
 import java.nio.charset.StandardCharsets;
 
 public class FileUtils {
+    /**
+     * Reading contents from file
+     * @param file
+     * @return
+     */
     public static InputStream getInputStream(String file) {
         InputStream input = ConfigUtils.class.getClass().getResourceAsStream(file);
         if (input == null) {
@@ -16,7 +21,6 @@ public class FileUtils {
             try {
                 input = new BufferedInputStream(new FileInputStream(file));
             } catch (FileNotFoundException e) {
-                // Ignore, this is handled below
             }
         }
         if (input == null) {
@@ -25,6 +29,12 @@ public class FileUtils {
         return input;
     }
 
+    /**
+     * Reading contents from files
+     * @param filePath
+     * @return
+     * @throws IOException
+     */
     public static String readFile(String filePath) throws IOException {
         InputStream input = getInputStream(filePath);
         if (input == null) {

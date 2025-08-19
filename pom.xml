@@ -24,7 +24,7 @@
         <cucumber.version>4.7.1</cucumber.version>
         <lombok.version>1.18.8</lombok.version>
         <cucumber.pico.version>1.2.5</cucumber.pico.version>
-        <commons.io.version>2.6</commons.io.version>
+        <commons.io.version>2.14.0</commons.io.version>
         <java.release.version>1.8</java.release.version>
 
     </properties>
